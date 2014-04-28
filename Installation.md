@@ -25,4 +25,4 @@ All available timezones are listed on http://php.net/manual/en/timezones.php
 - copy all module's files to the root of your WHMCS directory
 - copy all OnApp PHP Wrapper's files into {WHMCS}/includes/wrapper
 
-<br><br>
+<br>
