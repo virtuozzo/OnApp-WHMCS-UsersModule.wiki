@@ -1,5 +1,6 @@
-The upgrading/downgrading product means that customers have the possibility to update their existing package with more/less resources. 
+The upgrading/downgrading product means that customers have the possibility to update their existing packages with more/less resources.
 
-To provide the possibility of updating/downgrading product to clients.
+At OnApp resources allocation is based on billing plans.  
+To provide the possibility of upgrading/downgrading you should create as many as you wish identical WHMCS products with different product's name & OnApp billing plans. 
 
 <br>
