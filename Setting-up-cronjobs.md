@@ -45,3 +45,5 @@ For testing you should setup statistics collector (or run it from console) and r
 ```
 
 _Tester functionally is the same as generator itself, but it writes processed data to the file for review instead of generating real invoices._
+
+<br><br><br><br>
