@@ -1,5 +1,6 @@
+### Quick navigation
 [Add server](#adding-an-onapp-server-to-whmcs)  
-[Create a Server Group](#creating-a-server-group)
+[Create a Server Group](#creating-a-server-group)  
 [Create a Product](#creating-a-product)
 
 ### Adding an OnApp Server to WHMCS
