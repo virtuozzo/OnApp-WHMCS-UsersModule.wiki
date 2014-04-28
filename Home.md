@@ -1,4 +1,4 @@
-### updated on 29 of April 2014
+##### updated on 29 of April 2014
 
 - [Installation](Installation)
 - [Setting up cronjobs](Setting up cronjobs)
