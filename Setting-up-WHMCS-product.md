@@ -76,4 +76,4 @@ Once the module has been loaded, complete the form that appears with the details
 
 For more details on Products/Services in WHMCS, refer to [WHMCS documentation](http://docs.whmcs.com/Products_and_Services).
 
-<br><br><br><br>
+<br><br>
