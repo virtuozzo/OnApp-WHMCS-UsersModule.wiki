@@ -36,3 +36,37 @@ To create a server group:
  2. Choose how the new orders will be rotated.
  3. Specify the servers which should be placed into a group.
 5. Click **Save Changes** to add the new server group to WHMCS.
+
+
+### Creating a Product
+When you create a product based on the OnApp users module, you connect WHMCS to the OnApp server, and specify the properties and settings of the user which will be created in OnApp once the product has been ordered and activated. Each product must be assigned to a group which can either be visible or hidden from the order page (products may also be hidden individually). First you need to create a group. To do so:
+
+1. Go to **Setup > Product/Services > Product/Services** in your WHMCS Control Panel.
+2. Click the **Create a New Group** link.
+3. Fill in the form that appears.
+4. Click **Create Group** button.
+
+Then you will need to create a new product and assign it to the already created product group.  
+To create a product:
+
+1. Go to **Setup > Product/Services > Product/Services** in your WHMCS Control Panel.
+2. Click the **Create a New Product** link and fill in the form that appears:  
+![Adding product](images/3.png)  
+ 1. Choose the type of product. We recommend to use **Other** type.  
+ _The **Reseller Account** product type is not applicable for OnApp module._
+ 2. Select the group to which your product will belong on the customer order form. For instructions on how to create a group, refer to WHMCS documentation.
+ 3. Specify the desired product name.
+3. Click **Continue**.
+4. Complete the forms in the **Details** and **Pricing** tabs. For instructions, refer to WHMCS documentation.
+5. Go to the **Module Settings** tab and select **Onappusers** from the dropdown menu.  
+Once the module has been loaded, complete the form that appears with the details of your product:
+ - Choose **Onappusers** as a **Module name**.
+ - Choose the predefined **Server Group** of the OnApp server(s), which you added earlier.
+ - Specify **Billing Plan, User Role, Time Zone, User Group,** and **Default locale** users in OnApp are going to be created with.
+ - Tick the **Show advanced statistics in client area** checkbox to display billing statistics for used resources.
+ - Tick the **Show control pannel button in client area** checkbox to display the Manage my cloud button in the client area, which will direct user to the OnApp control panel.
+ - Tick the **Passthru taxes in OnApp payments** checkbox to include taxes in the OnApp payments.
+ - Specify the provisioning type.
+6. Set other settings and click **Save Changes** button.
+
+For more details on Products/Services in WHMCS, refer to [WHMCS documentation](http://docs.whmcs.com/Products_and_Services).
