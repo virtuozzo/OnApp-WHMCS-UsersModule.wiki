@@ -12,7 +12,7 @@ Second one is invoice generator.*
 **_DO NOT SETUP INVOICE GENERATOR BEFORE TESTING (SEE BELOW)!_**
 
 
-## Advanced usage
+### Advanced usage
 #####_Statistics collector_
 By default it starts grab data since last collection date (or the beginning of the month if it run for the first time) till the current time.  
 You can force collector to grab more data by passing desired  dates in format 'YYYY-MM-DD HH:MM' as a parameter:
@@ -36,7 +36,7 @@ You can force generator to generate invoices for the certain period by passing d
 **_for the proper calculation all dates should be entered in the server's timezone_**
 
 
-## Testing invoice generator
+### Testing invoice generator
 We strongly recommend to test invoice generator before using in production to be sure that it works properly.  
 For testing you should setup statistics collector (or run it from console) and run tester:
 
