@@ -15,7 +15,7 @@ Where:
   You may leave other fields blank. Also leave this form blank:  
 ![Adding server](images/2.png)
 5. Specify server details:  
-![Adding server](images/3.png)  
+![Adding server](images/3.jpg)  
 **Type** – choose Onappuser from the drop-down box.  
 **Username** – fill in the username which will be used to log in to your OnApp server to create virtual machines.  
 **Password** – the password for the specified username.  
