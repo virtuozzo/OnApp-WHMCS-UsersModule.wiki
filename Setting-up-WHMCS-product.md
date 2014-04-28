@@ -1,3 +1,6 @@
+[Add server](#Adding an OnApp Server to WHMCS)  
+[Create a Server Group](#creating-a-server-group)
+
 ### Adding an OnApp Server to WHMCS
 Before you can create a product, you need to add an OnApp server to WHMCS. To do so:
 
